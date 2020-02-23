@@ -1,1 +1,1 @@
-[Day 00]
+[Day 00](https://github.com/cozytk/data_structure/wiki/Day00).
